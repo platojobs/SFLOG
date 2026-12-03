@@ -1,12 +1,12 @@
 {
-  "pulse_count": 191,
-  "last_updated_utc": "2026-12-01T19:43:56Z",
-  "last_updated_local": "2026-12-01",
+  "pulse_count": 192,
+  "last_updated_utc": "2026-12-03T00:52:15Z",
+  "last_updated_local": "2026-12-03",
   "posts_total": 434,
-  "day_of_year": 335,
-  "daily_quote": "仓库安静，脉动很轻。",
+  "day_of_year": 337,
+  "daily_quote": "旧文仍在 BACKUP 里，新的脉动记下今天。",
   "spotlight": {
-    "title": "Flutter的冒泡排序和快速排序",
-    "file": "338_Flutter的冒泡排序和快速排序.md"
+    "title": "33云：swift的Mirror的内部实现，修改代码实现探索",
+    "file": "33_33云：swift的Mirror的内部实现，修改代码实现探索.md"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "pulse_count": 192,
-  "last_updated_utc": "2026-12-03T00:52:15Z",
-  "last_updated_local": "2026-12-03",
+  "pulse_count": 193,
+  "last_updated_utc": "2026-12-04T03:27:18Z",
+  "last_updated_local": "2026-12-04",
   "posts_total": 434,
-  "day_of_year": 337,
-  "daily_quote": "旧文仍在 BACKUP 里，新的脉动记下今天。",
+  "day_of_year": 338,
+  "daily_quote": "Issues 写博客，Actions 守节奏。",
   "spotlight": {
-    "title": "33云：swift的Mirror的内部实现，修改代码实现探索",
-    "file": "33_33云：swift的Mirror的内部实现，修改代码实现探索.md"
+    "title": "一把骨灰而已",
+    "file": "340_一把骨灰而已.md"
   }
 }

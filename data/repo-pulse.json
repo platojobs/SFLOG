@@ -1,12 +1,12 @@
 {
-  "pulse_count": 199,
-  "last_updated_utc": "2026-12-10T17:06:44Z",
-  "last_updated_local": "2026-12-10",
+  "pulse_count": 200,
+  "last_updated_utc": "2026-12-11T18:31:53Z",
+  "last_updated_local": "2026-12-11",
   "posts_total": 434,
-  "day_of_year": 344,
-  "daily_quote": "备份即记忆，每日一点维护，仓库也在呼吸。",
+  "day_of_year": 345,
+  "daily_quote": "旧文仍在 BACKUP 里，新的脉动记下今天。",
   "spotlight": {
-    "title": "新的开始，新的起点",
-    "file": "346_新的开始，新的起点.md"
+    "title": "音视频开发",
+    "file": "347_音视频开发.md"
   }
 }

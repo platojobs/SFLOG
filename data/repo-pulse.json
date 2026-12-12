@@ -1,12 +1,12 @@
 {
-  "pulse_count": 200,
-  "last_updated_utc": "2026-12-11T18:31:53Z",
-  "last_updated_local": "2026-12-11",
+  "pulse_count": 201,
+  "last_updated_utc": "2026-12-12T17:10:10Z",
+  "last_updated_local": "2026-12-12",
   "posts_total": 434,
-  "day_of_year": 345,
-  "daily_quote": "旧文仍在 BACKUP 里，新的脉动记下今天。",
+  "day_of_year": 346,
+  "daily_quote": "Issues 写博客，Actions 守节奏。",
   "spotlight": {
-    "title": "音视频开发",
-    "file": "347_音视频开发.md"
+    "title": "Hiking.in.the.afternoon",
+    "file": "348_Hiking.in.the.afternoon.md"
   }
 }

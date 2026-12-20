@@ -1,12 +1,12 @@
 {
-  "pulse_count": 208,
-  "last_updated_utc": "2026-12-19T08:20:32Z",
-  "last_updated_local": "2026-12-19",
+  "pulse_count": 209,
+  "last_updated_utc": "2026-12-20T08:36:14Z",
+  "last_updated_local": "2026-12-20",
   "posts_total": 434,
-  "day_of_year": 353,
-  "daily_quote": "旧文仍在 BACKUP 里，新的脉动记下今天。",
+  "day_of_year": 354,
+  "daily_quote": "Issues 写博客，Actions 守节奏。",
   "spotlight": {
-    "title": "Historically,.material.dart.and.cupertino.dart.were.bundled.directly.inside.the.Flutter.SDK..Starting.with.Flutter.3.44",
-    "file": "352_Historically,.material.dart.and.cupertino.dart.were.bundled.directly.inside.the.Flutter.SDK..Starting.with.Flutter.3.44.md"
+    "title": "Flutter.3.44.与.Google.I-O.2026.同时发布",
+    "file": "353_Flutter.3.44.与.Google.I-O.2026.同时发布.md"
   }
 }
